@@ -19,19 +19,10 @@ Janeesh Pemmasani plans, designs and builds websites, apps, marketing, AI video 
 
 | Project | What it is |
 |---|---|
-| [Kavin Interiors](https://kavininteriors.com) | Interior design in Chennai |
-| [Beyond Walls](https://www.webeyondwalls.com) | Interior design in Chennai |
-| [AV Tiles](https://www.avtiles.com) | Tile shop in Chennai |
-| [3 Tier Fitness](https://3tierfitness.in) | Commercial gym equipment |
 | [JAAS Films](https://jaas.janeeshp.com) | AI brand films and campaigns |
 | [Nexlevr](https://nexlevr.janeeshp.com) | Internships and digital work |
 
 [See all the work](https://www.janeeshp.com/works)
-
-## Recognition
-
-- ISTE Best Student 2025
-- GeeksforGeeks Ambassador
 
 ## Find Janeesh Pemmasani
 
