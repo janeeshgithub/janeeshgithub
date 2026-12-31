@@ -1,10 +1,10 @@
-<a href="https://www.janeeshp.com"><img src="https://www.janeeshp.com/share/home.jpg" alt="Janeesh Pemmasani, AI Digital Product &amp; Growth Marketer" width="100%"></a>
+<a href="https://www.janeeshp.com"><img src="https://www.janeeshp.com/share/home.jpg" alt="Janeesh Pemmasani, AI Growth Marketer" width="100%"></a>
 
 # Janeesh Pemmasani
 
-**AI Digital Product & Growth Marketer in Chennai, India.**
+**AI Growth Marketer and mentor in Chennai, India.**
 
-Janeesh Pemmasani plans, designs and builds websites, apps, marketing, AI video and automation for business owners and company teams. 20+ brands and still counting.
+I help businesses get found and get customers. I plan the digital marketing and product launches, then build the websites, AI video and automation behind them. 20+ brands and still counting.
 
 **[janeeshp.com](https://www.janeeshp.com)** · [About](https://www.janeeshp.com/about) · [Work](https://www.janeeshp.com/works) · [Book a free business call](https://www.janeeshp.com/book)
 
@@ -14,6 +14,7 @@ Janeesh Pemmasani plans, designs and builds websites, apps, marketing, AI video 
 - **[Growth marketing](https://www.janeeshp.com/services/growth-marketing)**: positioning, launch planning, social media, LinkedIn and Meta Ads
 - **[Design and AI video](https://www.janeeshp.com/services/design-and-ai-video)**: brand visuals, campaign designs and AI films
 - **[AI automation](https://www.janeeshp.com/services/ai-automation)**: the tasks a team repeats every week, taken care of
+- **[Mentoring](https://www.janeeshp.com/book#student)**: one-to-one sessions for students and early builders. 50+ peers mentored as a GeeksforGeeks Campus Ambassador
 
 ## Live work
 
